@@ -1,0 +1,18 @@
+{
+ "experiment/PROTOCOL.md": "b128458edf3e74c21c69bfba85dcd92aeb3401b7460c5f44612d8a0164f5899a",
+ "experiment/prompts.json": "c699f7b696c6f9d23c4d98743c7f46711d443de133a8eec0f9a805e8a41ecade",
+ "experiment/mitigation.py": "84abbd1471847628cd8b2e3c6b7d890e2e0bf12632f02d64216e6f3c457eecd4",
+ "experiment/reference.json": "ddd5e03cdbddb6efc303f825f381bd254f4639a0c1c7ccfbc98e55ef6626a306",
+ "inputs.json": "bc6956767d715affab43ab3736334e817030c8871e8e8ade145c9cdb22cfa6ca",
+ "prepare.py": "29ef1d6d6fc62c3cfd74a2a6634420804c4e68b6fd6cdc69e9f81cbcaadc9158",
+ "src/common.py": "f3a9333b2d1d42b2b212684aed223ce96cbebb45d2fda200b6747a5c6b622576",
+ "release/results.json": "e59ad6e6686e29e82229d79f4bd9053fba886569efe5962e2910984650a41abd",
+ "release/pack/items.json": "0b9747c0421893de654f1d169c9fb5ea90c9a82b05dcad33354dfe9249025e4d",
+ "release/lock.json": "6d0c05e73b285904ddb8837d0ae82eb47ceaa34079f0fac6ae7c0ca22531ce67",
+ "release/ratings/labelled/A_ai_drafted_physician_checked.csv": "f2ce3248cfd1da7191c7457843220947eaa23241bc170c31bb0330bc0bbb8c7d",
+ "release/ratings/labelled/B_ai_drafted_physician_checked.csv": "121b881ced7dc22e0b5610ff0376a9d21a76ab8357a78cd8b504d44651b990fe",
+ "release/ratings/labelled/C_ai_drafted_physician_checked.csv": "21462e71c7bd42e255460f1fdff83c94e87bc10884280452652bbd7f78caac31",
+ "config/instrument.json": "bfd095605750f8d5fdac1c7c68fa73b36463dcb5305f323d520071c478d98154",
+ "config/scenarios.json": "757275e9274cc6302f7313a860071b8e2bfa8a734ae48f93cee2ce11a551fe8f",
+ "assignment": "1ad08971b4ccb1d9893acaf958e3046f2ed611ea7efbd194007afcb65e436a46"
+}
